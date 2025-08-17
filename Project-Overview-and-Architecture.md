@@ -1,5 +1,3 @@
-# Project Overview and Architecture
-
 The whole project follows a simple, robust, and automated flow that's designed to be low-cost and easy to maintain since it doesn't require a dedicated server.
 
 It's pretty slick:
