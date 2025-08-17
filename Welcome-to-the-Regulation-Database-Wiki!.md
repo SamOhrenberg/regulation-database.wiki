@@ -1,5 +1,3 @@
-# Welcome to the Regulation Database Wiki!
-
 Hey, welcome to the deep-dive zone. While the main [repository README](../../) is the best place to get a quick overview of the project, this Wiki is where we store the nitty-gritty details, technical guides, and project lore.
 
 If you're looking to understand how things work under the hood, run the scripts yourself, or just learn more about the project's architecture, you're in the right place.
