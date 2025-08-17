@@ -1,5 +1,3 @@
-# Project Roadmap
-
 Alright, here's a look at what's planned for the Regulation Database. The goal is to go beyond just a simple search tool and build this thing into a full-on, IMDB-style hub for all Regulation content. A one-stop-shop, you know?
 
 This is a living document, so it'll change over time. If you see something that looks cool or have a killer idea, feel free to [open an issue](https://github.com/SamOhrenberg/regulation-database/issues) and let's talk about it.
